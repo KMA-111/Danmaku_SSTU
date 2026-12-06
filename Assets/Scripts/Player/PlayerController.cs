@@ -11,14 +11,25 @@ public class PlayerController : MonoBehaviour
     
     [Header("Hitbox")]
     [SerializeField] private GameObject hitboxVisual;
+    
+    private Rigidbody2D rb;
 
     private Vector2 movementInput;
+    
+    private void Awake()
+    {
+        rb = GetComponent<Rigidbody2D>();
+    }
 
     private void Update()
     {
         ReadInput();
-        Move();
         UpdateHitboxVisual();
+    }
+    
+    private void FixedUpdate()
+    {
+        Move();
     }
 
     private void UpdateHitboxVisual()
@@ -40,6 +51,7 @@ public class PlayerController : MonoBehaviour
     }
 
     
+   
     private void Move()
     {
         float currentSpeed = moveSpeed;
@@ -49,16 +61,15 @@ public class PlayerController : MonoBehaviour
             currentSpeed *= focusSpeedMultiplier;
         }
 
-        Vector3 movement = new Vector3(
-            movementInput.x,
-            movementInput.y,
-            0f
-        );
+        Vector2 movement = movementInput * currentSpeed * Time.fixedDeltaTime;
 
-        transform.position += movement * currentSpeed * Time.deltaTime;
+        Vector2 newPosition = rb.position + movement;
+
+        rb.MovePosition(newPosition);
 
         ClampPosition();
     }
+
 
     private void ClampPosition()
     {
