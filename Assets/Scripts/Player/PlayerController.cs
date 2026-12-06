@@ -52,6 +52,7 @@ public class PlayerController : MonoBehaviour
 
     
    
+    
     private void Move()
     {
         float currentSpeed = moveSpeed;
@@ -65,18 +66,21 @@ public class PlayerController : MonoBehaviour
 
         Vector2 newPosition = rb.position + movement;
 
-        rb.MovePosition(newPosition);
+        newPosition = ClampPosition(newPosition);
 
-        ClampPosition();
+        rb.MovePosition(newPosition);
     }
 
 
-    private void ClampPosition()
+
+    
+    
+    private Vector2 ClampPosition(Vector2 position)
     {
         Camera mainCamera = Camera.main;
 
         if (mainCamera == null)
-            return;
+            return position;
 
         Vector3 minBounds = mainCamera.ViewportToWorldPoint(
             new Vector3(0, 0, 0)
@@ -90,22 +94,20 @@ public class PlayerController : MonoBehaviour
         float halfHeight = transform.localScale.y / 2f;
 
         float clampedX = Mathf.Clamp(
-            transform.position.x,
+            position.x,
             minBounds.x + halfWidth + screenPadding,
             maxBounds.x - halfWidth - screenPadding
         );
 
         float clampedY = Mathf.Clamp(
-            transform.position.y,
+            position.y,
             minBounds.y + halfHeight + screenPadding,
             maxBounds.y - halfHeight - screenPadding
         );
 
-        transform.position = new Vector3(
-            clampedX,
-            clampedY,
-            transform.position.z
-        );
+        return new Vector2(clampedX, clampedY);
     }
+
+
 
 }
