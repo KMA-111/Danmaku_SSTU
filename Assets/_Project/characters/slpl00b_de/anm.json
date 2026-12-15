@@ -1,0 +1,17 @@
+{
+  "source": "data/title/slpl00b.png",
+  "anm_w": 2048,
+  "anm_h": 2048,
+  "dds": "slpl00b_4k_de.dds",
+  "sprites": [
+    {
+      "id": 0,
+      "x": 1.0,
+      "y": 1.0,
+      "w": 1266.0,
+      "h": 1400.0,
+      "anchor_x": 0.0,
+      "anchor_y": 0.0
+    }
+  ]
+}

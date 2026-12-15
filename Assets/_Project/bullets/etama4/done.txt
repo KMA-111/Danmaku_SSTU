@@ -1,0 +1,1 @@
+etama4_4k.dds 1024x1024 sprites 25/25 source data/etama/etama4.png

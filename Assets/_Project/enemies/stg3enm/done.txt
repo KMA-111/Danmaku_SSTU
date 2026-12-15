@@ -1,0 +1,1 @@
+stg3enm_4k.dds 4096x4096 sprites 97/97 source data/stgenm/stg3enm.png

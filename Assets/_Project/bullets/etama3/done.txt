@@ -1,0 +1,1 @@
+etama3_4k.dds 2048x2048 sprites 154/154 source data/etama/etama3.png

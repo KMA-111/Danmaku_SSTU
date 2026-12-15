@@ -1,0 +1,1 @@
+face03a_4k.dds 2048x2048 sprites 2/2 source data/face/face03a.png

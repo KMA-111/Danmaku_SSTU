@@ -1,0 +1,26 @@
+{
+  "source": "data/face/face08b.png",
+  "anm_w": 1024,
+  "anm_h": 1024,
+  "dds": "face08b_4k.dds",
+  "sprites": [
+    {
+      "id": 0,
+      "x": 1.0,
+      "y": 1.0,
+      "w": 505.0,
+      "h": 1010.0,
+      "anchor_x": 0.0,
+      "anchor_y": 0.0
+    },
+    {
+      "id": 1,
+      "x": 507.0,
+      "y": 1.0,
+      "w": 505.0,
+      "h": 1010.0,
+      "anchor_x": 0.0,
+      "anchor_y": 0.0
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "data/face/face01a.png",
+  "anm_w": 2048,
+  "anm_h": 2048,
+  "dds": "face01a_4k.dds",
+  "sprites": [
+    {
+      "id": 0,
+      "x": 1.0,
+      "y": 1.0,
+      "w": 620.0,
+      "h": 1024.0,
+      "anchor_x": 0.0,
+      "anchor_y": 0.0
+    },
+    {
+      "id": 1,
+      "x": 622.0,
+      "y": 1.0,
+      "w": 620.0,
+      "h": 1024.0,
+      "anchor_x": 0.0,
+      "anchor_y": 0.0
+    }
+  ]
+}

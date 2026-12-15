@@ -1,0 +1,1 @@
+etama3_2_4k.dds 256x256 sprites 32/32 source data/etama/etama3_2.png

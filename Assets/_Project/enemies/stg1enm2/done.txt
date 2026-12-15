@@ -1,0 +1,1 @@
+stg1enm2_4k.dds 4096x4096 sprites 27/27 source data/stgenm/stg1enm2.png

@@ -1,0 +1,1 @@
+eff00_4k.dds 1024x1024 sprites 36/36 source data/eff00/eff00.png

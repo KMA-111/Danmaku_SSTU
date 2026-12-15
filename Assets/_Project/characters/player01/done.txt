@@ -1,0 +1,1 @@
+player01_4k.dds 2048x2048 sprites 35/35 source data/player00/player01.png

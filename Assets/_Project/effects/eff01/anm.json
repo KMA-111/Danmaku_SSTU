@@ -1,0 +1,17 @@
+{
+  "source": "data/eff00/eff01.png",
+  "anm_w": 576,
+  "anm_h": 576,
+  "dds": "eff01_4k.dds",
+  "sprites": [
+    {
+      "id": 0,
+      "x": 0.0,
+      "y": 0.0,
+      "w": 864.0,
+      "h": 1008.0,
+      "anchor_x": 0.0,
+      "anchor_y": 0.0
+    }
+  ]
+}

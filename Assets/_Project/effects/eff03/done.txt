@@ -1,0 +1,1 @@
+eff03_4k.dds 1152x1152 sprites 1/1 source data/eff00/eff03.png

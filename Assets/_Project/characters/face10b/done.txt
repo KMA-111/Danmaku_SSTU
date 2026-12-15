@@ -1,0 +1,1 @@
+face10b_4k.dds 2048x2048 sprites 1/1 source data/face/face10b.png

@@ -1,0 +1,1 @@
+eff07_4k.dds 2048x2048 sprites 1/1 source data/eff00/eff07.png

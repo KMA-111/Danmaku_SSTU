@@ -1,0 +1,1 @@
+slpl00a_4k.dds 4096x4096 sprites 1/1 source data/title/slpl00a.png
